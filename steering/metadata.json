@@ -1,0 +1,18 @@
+{
+  "seed": 0,
+  "layer_hidden_state": 18,
+  "block_index": 17,
+  "regularization_C": 0.01,
+  "validation_auc_by_C": {
+    "0.001": 0.8990208078335373,
+    "0.01": 0.9017747858017136,
+    "0.1": 0.8921664626682987,
+    "1.0": 0.8832007343941249
+  },
+  "n_train": 1415,
+  "n_validation": 466,
+  "n_test": 469,
+  "direction_sign": "higher probe score predicts incorrect",
+  "direction_norm": 1.0,
+  "train_projection_std": 0.11779517225697486
+}

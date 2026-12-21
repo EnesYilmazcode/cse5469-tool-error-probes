@@ -1,0 +1,10 @@
+{
+  "strength": 32.0,
+  "condition": "probe_+32",
+  "selection": "largest absolute paired accuracy change; parseability within 5 percentage points of baseline; ties favor smaller magnitude",
+  "validation_n": 80,
+  "validation_accuracy_change": -0.025,
+  "validation_parseable": 1.0,
+  "baseline_parseable": 1.0,
+  "warning": "Pilot uses syntactic parseability, not full schema validity; evaluate schema validity before applying the planned Q4 decision rule."
+}

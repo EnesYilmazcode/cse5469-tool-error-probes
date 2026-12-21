@@ -1,0 +1,63 @@
+{
+  "n": 80,
+  "conditions": {
+    "none": {
+      "accuracy": 0.7125,
+      "parseable_rate": 0.9875,
+      "schema_valid_rate": 0.95,
+      "changed_response_rate": 0.0
+    },
+    "probe": {
+      "accuracy": 0.675,
+      "parseable_rate": 1.0,
+      "schema_valid_rate": 0.9625,
+      "changed_response_rate": 0.275
+    },
+    "random_0": {
+      "accuracy": 0.6875,
+      "parseable_rate": 1.0,
+      "schema_valid_rate": 0.925,
+      "changed_response_rate": 0.2125
+    },
+    "random_1": {
+      "accuracy": 0.675,
+      "parseable_rate": 0.975,
+      "schema_valid_rate": 0.9375,
+      "changed_response_rate": 0.4
+    },
+    "random_2": {
+      "accuracy": 0.6625,
+      "parseable_rate": 0.975,
+      "schema_valid_rate": 0.9125,
+      "changed_response_rate": 0.25
+    },
+    "random_3": {
+      "accuracy": 0.7,
+      "parseable_rate": 1.0,
+      "schema_valid_rate": 0.9,
+      "changed_response_rate": 0.3
+    },
+    "random_4": {
+      "accuracy": 0.7125,
+      "parseable_rate": 1.0,
+      "schema_valid_rate": 0.9375,
+      "changed_response_rate": 0.2125
+    }
+  },
+  "selected_validation": {
+    "strength": 32.0,
+    "condition": "probe_+32",
+    "selection": "largest absolute paired accuracy change; parseability within 5 percentage points of baseline; ties favor smaller magnitude",
+    "validation_n": 80,
+    "validation_accuracy_change": -0.025,
+    "validation_parseable": 1.0,
+    "baseline_parseable": 1.0,
+    "warning": "Pilot uses syntactic parseability, not full schema validity; evaluate schema validity before applying the planned Q4 decision rule."
+  },
+  "probe_minus_average_random_accuracy": -0.012500000000000006,
+  "probe_minus_average_random_95ci": [
+    -0.06999999999999999,
+    0.042499999999999996
+  ],
+  "schema_check_note": "Literal Python calls using named arguments, offered function names, and normalized parameter schemas; conservative approximation, not BFCL full semantic grading."
+}

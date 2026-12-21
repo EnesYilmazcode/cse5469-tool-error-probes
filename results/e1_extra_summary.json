@@ -1,0 +1,1989 @@
+{
+ "per_seed": [
+  {
+   "seed": 0,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 30,
+   "C_prompt": 0.01,
+   "n": 469,
+   "n_wrong": 116,
+   "auroc_surface": 0.7268486861385172,
+   "auprc_surface": 0.5173416752716916,
+   "auroc_tokenprob": 0.8610432743967958,
+   "auprc_tokenprob": 0.7266698236831066,
+   "auroc_minilm": 0.7276790075217349,
+   "auprc_minilm": 0.4880070122317647,
+   "auroc_probe_resp": 0.8821187848002345,
+   "auprc_probe_resp": 0.7758152146382614,
+   "auroc_probe_prompt": 0.7874133046791051,
+   "auprc_probe_prompt": 0.5992881086774037,
+   "auroc_shuffled_resp": 0.4695955846439387,
+   "auprc_shuffled_resp": 0.28470215776956304,
+   "auroc_shuffled_prompt": 0.45496727556901434,
+   "auprc_shuffled_prompt": 0.23045163852303552,
+   "auroc_outside_ens": 0.8730585132362997,
+   "auprc_outside_ens": 0.7442807941257915,
+   "auroc_outside_plus_probe": 0.9130848881508254,
+   "auprc_outside_plus_probe": 0.803720658265303,
+   "gain": 0.040026374914525764,
+   "gain_ci": [
+    0.017072317501266563,
+    0.0652812346794551
+   ],
+   "probe_minus_surface": 0.15527009866171737,
+   "probe_minus_surface_ci": [
+    0.10550741707238101,
+    0.20560876358059563
+   ],
+   "probe_minus_tokenprob": 0.02107551040343869,
+   "probe_minus_tokenprob_ci": [
+    -0.02788768404748812,
+    0.07093595560282219
+   ],
+   "probe_minus_minilm": 0.15443977727849967,
+   "probe_minus_minilm_ci": [
+    0.10263523630200803,
+    0.20743897104667391
+   ],
+   "probe_minus_outside_ens": 0.009060271563934852,
+   "probe_minus_outside_ens_ci": [
+    -0.031013905298693134,
+    0.0497756685424753
+   ],
+   "selectivity": 0.41252320015629584,
+   "selectivity_ci": [
+    0.3330470996288738,
+    0.48730720452134946
+   ],
+   "live_n": 280,
+   "live_n_wrong": 94,
+   "live_auroc_outside_ens": 0.8633607870052621,
+   "live_auroc_outside_plus_probe": 0.9052848318462594,
+   "live_auroc_probe_resp": 0.8822351864561885,
+   "live_auroc_tokenprob": 0.8496339510409516,
+   "live_gain": 0.04192404484099732,
+   "live_gain_ci": [
+    0.011199266239309873,
+    0.07918946656369692
+   ],
+   "nonlive_n": 189,
+   "nonlive_n_wrong": 22,
+   "nonlive_auroc_outside_ens": 0.864452912357104,
+   "nonlive_auroc_outside_plus_probe": 0.9025585193249863,
+   "nonlive_auroc_probe_resp": 0.8124659771366358,
+   "nonlive_auroc_tokenprob": 0.8971148611867175,
+   "nonlive_gain": 0.038105606967882344,
+   "nonlive_gain_ci": [
+    -0.007666196141695189,
+    0.1026197604790419
+   ]
+  },
+  {
+   "seed": 1,
+   "layer_resp": 18,
+   "C_resp": 0.001,
+   "layer_prompt": 30,
+   "C_prompt": 0.001,
+   "n": 465,
+   "n_wrong": 102,
+   "auroc_surface": 0.7640306811429807,
+   "auprc_surface": 0.524942720731233,
+   "auroc_tokenprob": 0.8455409712094204,
+   "auprc_tokenprob": 0.7049659703840161,
+   "auroc_minilm": 0.7376168098093232,
+   "auprc_minilm": 0.4554197955082698,
+   "auroc_probe_resp": 0.8802463134013936,
+   "auprc_probe_resp": 0.7354639300604626,
+   "auroc_probe_prompt": 0.7920380273321449,
+   "auprc_probe_prompt": 0.5134307410834009,
+   "auroc_shuffled_resp": 0.4613784907902555,
+   "auprc_shuffled_resp": 0.2123489714153562,
+   "auroc_shuffled_prompt": 0.48590179873602335,
+   "auprc_shuffled_prompt": 0.23107759054168336,
+   "auroc_outside_ens": 0.8656619672662454,
+   "auprc_outside_ens": 0.7089696937939438,
+   "auroc_outside_plus_probe": 0.8932101766326365,
+   "auprc_outside_plus_probe": 0.7620649582772814,
+   "gain": 0.02754820936639102,
+   "gain_ci": [
+    0.010581495503475554,
+    0.04657339786507409
+   ],
+   "probe_minus_surface": 0.11621563225841292,
+   "probe_minus_surface_ci": [
+    0.07137102707345579,
+    0.1643675650627138
+   ],
+   "probe_minus_tokenprob": 0.03470534219197319,
+   "probe_minus_tokenprob_ci": [
+    -0.009233059778152374,
+    0.07993747515415667
+   ],
+   "probe_minus_minilm": 0.14262950359207038,
+   "probe_minus_minilm_ci": [
+    0.09103929075890387,
+    0.19577670804353767
+   ],
+   "probe_minus_outside_ens": 0.01458434613514814,
+   "probe_minus_outside_ens_ci": [
+    -0.01825404834124388,
+    0.048370469782712935
+   ],
+   "selectivity": 0.4188678226111381,
+   "selectivity_ci": [
+    0.33917536553461075,
+    0.4928294881859522
+   ],
+   "live_n": 271,
+   "live_n_wrong": 84,
+   "live_auroc_outside_ens": 0.8379169849758085,
+   "live_auroc_outside_plus_probe": 0.8799974535268653,
+   "live_auroc_probe_resp": 0.8647186147186148,
+   "live_auroc_tokenprob": 0.8318054494525083,
+   "live_gain": 0.04208046855105685,
+   "live_gain_ci": [
+    0.01238288092593785,
+    0.07378910278325293
+   ],
+   "nonlive_n": 194,
+   "nonlive_n_wrong": 18,
+   "nonlive_auroc_outside_ens": 0.8308080808080807,
+   "nonlive_auroc_outside_plus_probe": 0.8475378787878788,
+   "nonlive_auroc_probe_resp": 0.8503787878787878,
+   "nonlive_auroc_tokenprob": 0.8355429292929293,
+   "nonlive_gain": 0.016729797979798122,
+   "nonlive_gain_ci": [
+    -0.021067415730337102,
+    0.0625768646820663
+   ]
+  },
+  {
+   "seed": 2,
+   "layer_resp": 26,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 472,
+   "n_wrong": 97,
+   "auroc_surface": 0.7308041237113402,
+   "auprc_surface": 0.48169616505351504,
+   "auroc_tokenprob": 0.8461305841924399,
+   "auprc_tokenprob": 0.6631835047761743,
+   "auroc_minilm": 0.7499106529209623,
+   "auprc_minilm": 0.4800204888511555,
+   "auroc_probe_resp": 0.8401649484536082,
+   "auprc_probe_resp": 0.6818377765311983,
+   "auroc_probe_prompt": 0.8012096219931272,
+   "auprc_probe_prompt": 0.5406150436483828,
+   "auroc_shuffled_resp": 0.40208934707903776,
+   "auprc_shuffled_resp": 0.1913335725611251,
+   "auroc_shuffled_prompt": 0.44662542955326456,
+   "auprc_shuffled_prompt": 0.2193513504324264,
+   "auroc_outside_ens": 0.87293470790378,
+   "auprc_outside_ens": 0.6874423732058874,
+   "auroc_outside_plus_probe": 0.8952027491408935,
+   "auprc_outside_plus_probe": 0.7421530847419676,
+   "gain": 0.022268041237113456,
+   "gain_ci": [
+    0.0019600960042136435,
+    0.045251844307411276
+   ],
+   "probe_minus_surface": 0.10936082474226805,
+   "probe_minus_surface_ci": [
+    0.054672342780262666,
+    0.165836286042896
+   ],
+   "probe_minus_tokenprob": -0.005965635738831687,
+   "probe_minus_tokenprob_ci": [
+    -0.06337083102199419,
+    0.05119730066900641
+   ],
+   "probe_minus_minilm": 0.09025429553264597,
+   "probe_minus_minilm_ci": [
+    0.031112822299161107,
+    0.15239072176018062
+   ],
+   "probe_minus_outside_ens": -0.0327697594501718,
+   "probe_minus_outside_ens_ci": [
+    -0.07854300603110667,
+    0.01012336659482372
+   ],
+   "selectivity": 0.43807560137457047,
+   "selectivity_ci": [
+    0.35179521577092937,
+    0.5263092017701968
+   ],
+   "live_n": 270,
+   "live_n_wrong": 85,
+   "live_auroc_outside_ens": 0.8279809220985691,
+   "live_auroc_outside_plus_probe": 0.8621303656597773,
+   "live_auroc_probe_resp": 0.8036248012718602,
+   "live_auroc_tokenprob": 0.8179968203497615,
+   "live_gain": 0.03414944356120819,
+   "live_gain_ci": [
+    -0.0009281863106237826,
+    0.07434080469234158
+   ],
+   "nonlive_n": 202,
+   "nonlive_n_wrong": 12,
+   "nonlive_auroc_outside_ens": 0.8767543859649123,
+   "nonlive_auroc_outside_plus_probe": 0.8635964912280703,
+   "nonlive_auroc_probe_resp": 0.7837719298245613,
+   "nonlive_auroc_tokenprob": 0.9065789473684209,
+   "nonlive_gain": -0.013157894736842035,
+   "nonlive_gain_ci": [
+    -0.04738446601848581,
+    0.015716842311221366
+   ]
+  },
+  {
+   "seed": 3,
+   "layer_resp": 26,
+   "C_resp": 0.001,
+   "layer_prompt": 28,
+   "C_prompt": 0.01,
+   "n": 470,
+   "n_wrong": 100,
+   "auroc_surface": 0.7518918918918919,
+   "auprc_surface": 0.5163105507419588,
+   "auroc_tokenprob": 0.8704594594594595,
+   "auprc_tokenprob": 0.7275117516396101,
+   "auroc_minilm": 0.7127297297297297,
+   "auprc_minilm": 0.43108276785623184,
+   "auroc_probe_resp": 0.865108108108108,
+   "auprc_probe_resp": 0.7474185842800897,
+   "auroc_probe_prompt": 0.7363243243243244,
+   "auprc_probe_prompt": 0.500206092236545,
+   "auroc_shuffled_resp": 0.5113783783783784,
+   "auprc_shuffled_resp": 0.24962185446075935,
+   "auroc_shuffled_prompt": 0.5274324324324324,
+   "auprc_shuffled_prompt": 0.24332464987443891,
+   "auroc_outside_ens": 0.8956756756756756,
+   "auprc_outside_ens": 0.7433117199288996,
+   "auroc_outside_plus_probe": 0.9087837837837837,
+   "auprc_outside_plus_probe": 0.7972607591520662,
+   "gain": 0.01310810810810803,
+   "gain_ci": [
+    -0.0005227964493502323,
+    0.02952953307125998
+   ],
+   "probe_minus_surface": 0.11321621621621614,
+   "probe_minus_surface_ci": [
+    0.06762066828445891,
+    0.15894576681133582
+   ],
+   "probe_minus_tokenprob": -0.005351351351351452,
+   "probe_minus_tokenprob_ci": [
+    -0.05204890592833292,
+    0.04476638497235034
+   ],
+   "probe_minus_minilm": 0.1523783783783783,
+   "probe_minus_minilm_ci": [
+    0.08848878070442369,
+    0.2184062848082226
+   ],
+   "probe_minus_outside_ens": -0.03056756756756762,
+   "probe_minus_outside_ens_ci": [
+    -0.0655387829127791,
+    0.004344617221882246
+   ],
+   "selectivity": 0.3537297297297296,
+   "selectivity_ci": [
+    0.2688410662951639,
+    0.43394478413946125
+   ],
+   "live_n": 264,
+   "live_n_wrong": 79,
+   "live_auroc_outside_ens": 0.8604858022579542,
+   "live_auroc_outside_plus_probe": 0.8913445090660281,
+   "live_auroc_probe_resp": 0.8541224769072872,
+   "live_auroc_tokenprob": 0.8437222032158741,
+   "live_gain": 0.0308587068080739,
+   "live_gain_ci": [
+    0.0053979557936927325,
+    0.06089283457434958
+   ],
+   "nonlive_n": 206,
+   "nonlive_n_wrong": 21,
+   "nonlive_auroc_outside_ens": 0.9037323037323037,
+   "nonlive_auroc_outside_plus_probe": 0.8952380952380952,
+   "nonlive_auroc_probe_resp": 0.8133848133848133,
+   "nonlive_auroc_tokenprob": 0.8980694980694981,
+   "nonlive_gain": -0.008494208494208566,
+   "nonlive_gain_ci": [
+    -0.03414208844840324,
+    0.015074109532849066
+   ]
+  },
+  {
+   "seed": 4,
+   "layer_resp": 16,
+   "C_resp": 0.001,
+   "layer_prompt": 18,
+   "C_prompt": 0.001,
+   "n": 471,
+   "n_wrong": 102,
+   "auroc_surface": 0.7907168287369148,
+   "auprc_surface": 0.590754529210451,
+   "auroc_tokenprob": 0.8634358892608535,
+   "auprc_tokenprob": 0.7460690977595662,
+   "auroc_minilm": 0.7033051703066049,
+   "auprc_minilm": 0.45841349827605665,
+   "auroc_probe_resp": 0.9127743238216697,
+   "auprc_probe_resp": 0.8049088319641796,
+   "auroc_probe_prompt": 0.8409054678782082,
+   "auprc_probe_prompt": 0.6558039286072745,
+   "auroc_shuffled_resp": 0.42148892077156075,
+   "auprc_shuffled_resp": 0.21458595608428616,
+   "auroc_shuffled_prompt": 0.4766193740368776,
+   "auprc_shuffled_prompt": 0.24273339675455605,
+   "auroc_outside_ens": 0.8809182209469154,
+   "auprc_outside_ens": 0.7745055683361742,
+   "auroc_outside_plus_probe": 0.9273872150486211,
+   "auprc_outside_plus_probe": 0.8391234761994584,
+   "gain": 0.046468994101705685,
+   "gain_ci": [
+    0.02229599943254369,
+    0.07289827471929328
+   ],
+   "probe_minus_surface": 0.12205749508475483,
+   "probe_minus_surface_ci": [
+    0.07695742153044137,
+    0.16861041360965984
+   ],
+   "probe_minus_tokenprob": 0.04933843456081621,
+   "probe_minus_tokenprob_ci": [
+    0.0019149212332543243,
+    0.09549520370472457
+   ],
+   "probe_minus_minilm": 0.2094691535150648,
+   "probe_minus_minilm_ci": [
+    0.15638390173252453,
+    0.2658063975199683
+   ],
+   "probe_minus_outside_ens": 0.031856102874754266,
+   "probe_minus_outside_ens_ci": [
+    -0.007173665043559784,
+    0.07025389870068081
+   ],
+   "selectivity": 0.4912854030501089,
+   "selectivity_ci": [
+    0.41589054166133665,
+    0.5626979519994811
+   ],
+   "live_n": 285,
+   "live_n_wrong": 86,
+   "live_auroc_outside_ens": 0.8520509524366017,
+   "live_auroc_outside_plus_probe": 0.9170269954423279,
+   "live_auroc_probe_resp": 0.9097230337735187,
+   "live_auroc_tokenprob": 0.8515250671964473,
+   "live_gain": 0.06497604300572624,
+   "live_gain_ci": [
+    0.029430652589839124,
+    0.10513310808589654
+   ],
+   "nonlive_n": 186,
+   "nonlive_n_wrong": 16,
+   "nonlive_auroc_outside_ens": 0.8838235294117647,
+   "nonlive_auroc_outside_plus_probe": 0.9088235294117647,
+   "nonlive_auroc_probe_resp": 0.8650735294117647,
+   "nonlive_auroc_tokenprob": 0.8941176470588235,
+   "nonlive_gain": 0.025000000000000022,
+   "nonlive_gain_ci": [
+    -0.020241701447763168,
+    0.07500361271676294
+   ]
+  },
+  {
+   "seed": 5,
+   "layer_resp": 28,
+   "C_resp": 0.01,
+   "layer_prompt": 28,
+   "C_prompt": 0.001,
+   "n": 476,
+   "n_wrong": 84,
+   "auroc_surface": 0.7216350826044703,
+   "auprc_surface": 0.4227059252485915,
+   "auroc_tokenprob": 0.866101797862002,
+   "auprc_tokenprob": 0.6841263948922021,
+   "auroc_minilm": 0.6794521379980564,
+   "auprc_minilm": 0.3444883254339154,
+   "auroc_probe_resp": 0.8592383381924198,
+   "auprc_probe_resp": 0.7036606312700593,
+   "auroc_probe_prompt": 0.7684645286686103,
+   "auprc_probe_prompt": 0.44103922789826694,
+   "auroc_shuffled_resp": 0.3970481049562682,
+   "auprc_shuffled_resp": 0.16243461526474534,
+   "auroc_shuffled_prompt": 0.4516520894071914,
+   "auprc_shuffled_prompt": 0.16010065103263726,
+   "auroc_outside_ens": 0.8717201166180758,
+   "auprc_outside_ens": 0.6757406159879423,
+   "auroc_outside_plus_probe": 0.9104713313896987,
+   "auprc_outside_plus_probe": 0.7717453107510293,
+   "gain": 0.03875121477162291,
+   "gain_ci": [
+    0.015245155381671396,
+    0.06571657174411427
+   ],
+   "probe_minus_surface": 0.1376032555879495,
+   "probe_minus_surface_ci": [
+    0.07404686564978874,
+    0.19820694711669268
+   ],
+   "probe_minus_tokenprob": -0.006863459669582239,
+   "probe_minus_tokenprob_ci": [
+    -0.06809520590261159,
+    0.05486844805406171
+   ],
+   "probe_minus_minilm": 0.17978620019436342,
+   "probe_minus_minilm_ci": [
+    0.11617168384645121,
+    0.24610890774478086
+   ],
+   "probe_minus_outside_ens": -0.01248177842565601,
+   "probe_minus_outside_ens_ci": [
+    -0.05973952094054713,
+    0.03341806131553842
+   ],
+   "selectivity": 0.4621902332361516,
+   "selectivity_ci": [
+    0.36722744680578995,
+    0.5529105934253499
+   ],
+   "live_n": 249,
+   "live_n_wrong": 66,
+   "live_auroc_outside_ens": 0.8275376717999668,
+   "live_auroc_outside_plus_probe": 0.9061102831594635,
+   "live_auroc_probe_resp": 0.8564331843020369,
+   "live_auroc_tokenprob": 0.8422752111276702,
+   "live_gain": 0.07857261135949667,
+   "live_gain_ci": [
+    0.033526448555404306,
+    0.12903603395477056
+   ],
+   "nonlive_n": 227,
+   "nonlive_n_wrong": 18,
+   "nonlive_auroc_outside_ens": 0.880648591174907,
+   "nonlive_auroc_outside_plus_probe": 0.8758639021796917,
+   "nonlive_auroc_probe_resp": 0.7884104199893673,
+   "nonlive_auroc_tokenprob": 0.9098883572567783,
+   "nonlive_gain": -0.004784688995215336,
+   "nonlive_gain_ci": [
+    -0.023643410852713154,
+    0.011737779618889865
+   ]
+  },
+  {
+   "seed": 6,
+   "layer_resp": 16,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 468,
+   "n_wrong": 98,
+   "auroc_surface": 0.765195808052951,
+   "auprc_surface": 0.4936066320382502,
+   "auroc_tokenprob": 0.8396856039713182,
+   "auprc_tokenprob": 0.6743573373037451,
+   "auroc_minilm": 0.7548814120242691,
+   "auprc_minilm": 0.43920241980660946,
+   "auroc_probe_resp": 0.8946773303916161,
+   "auprc_probe_resp": 0.7531222907503716,
+   "auroc_probe_prompt": 0.8214837286265858,
+   "auprc_probe_prompt": 0.5433451155053298,
+   "auroc_shuffled_resp": 0.4716216216216217,
+   "auprc_shuffled_resp": 0.21713851107451027,
+   "auroc_shuffled_prompt": 0.47010479867622723,
+   "auprc_shuffled_prompt": 0.21877298695453223,
+   "auroc_outside_ens": 0.8668781025923883,
+   "auprc_outside_ens": 0.7065177305888928,
+   "auroc_outside_plus_probe": 0.9061224489795918,
+   "auprc_outside_plus_probe": 0.7770056886149176,
+   "gain": 0.03924434638720353,
+   "gain_ci": [
+    0.017973558716965092,
+    0.061100622588706084
+   ],
+   "probe_minus_surface": 0.12948152233866517,
+   "probe_minus_surface_ci": [
+    0.08175803658664245,
+    0.17734427596695698
+   ],
+   "probe_minus_tokenprob": 0.054991726420297926,
+   "probe_minus_tokenprob_ci": [
+    0.00917386359346089,
+    0.10012310629535744
+   ],
+   "probe_minus_minilm": 0.13979591836734706,
+   "probe_minus_minilm_ci": [
+    0.08803133945749125,
+    0.19338235126194028
+   ],
+   "probe_minus_outside_ens": 0.027799227799227832,
+   "probe_minus_outside_ens_ci": [
+    -0.009515299034464053,
+    0.0642881968201369
+   ],
+   "selectivity": 0.42305570876999443,
+   "selectivity_ci": [
+    0.3434889123108369,
+    0.504653822659465
+   ],
+   "live_n": 286,
+   "live_n_wrong": 88,
+   "live_auroc_outside_ens": 0.8172635445362718,
+   "live_auroc_outside_plus_probe": 0.8822887970615243,
+   "live_auroc_probe_resp": 0.8791322314049587,
+   "live_auroc_tokenprob": 0.8197314049586777,
+   "live_gain": 0.06502525252525249,
+   "live_gain_ci": [
+    0.030147900675538887,
+    0.1015517454052054
+   ],
+   "nonlive_n": 182,
+   "nonlive_n_wrong": 10,
+   "nonlive_auroc_outside_ens": 0.8662790697674418,
+   "nonlive_auroc_outside_plus_probe": 0.8616279069767443,
+   "nonlive_auroc_probe_resp": 0.8069767441860466,
+   "nonlive_auroc_tokenprob": 0.8767441860465116,
+   "nonlive_gain": -0.0046511627906975495,
+   "nonlive_gain_ci": [
+    -0.03469073511642346,
+    0.026584552927024812
+   ]
+  },
+  {
+   "seed": 7,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 24,
+   "C_prompt": 0.001,
+   "n": 467,
+   "n_wrong": 99,
+   "auroc_surface": 0.7345740008783487,
+   "auprc_surface": 0.49135663255101525,
+   "auroc_tokenprob": 0.8599033816425121,
+   "auprc_tokenprob": 0.6948884582404699,
+   "auroc_minilm": 0.7122310057092667,
+   "auprc_minilm": 0.4311883808033009,
+   "auroc_probe_resp": 0.8816974088713219,
+   "auprc_probe_resp": 0.746385553553462,
+   "auroc_probe_prompt": 0.8225461133069829,
+   "auprc_probe_prompt": 0.5014338863824894,
+   "auroc_shuffled_resp": 0.4600076855511638,
+   "auprc_shuffled_resp": 0.24632435375293488,
+   "auroc_shuffled_prompt": 0.44046442687747045,
+   "auprc_shuffled_prompt": 0.1881311480021265,
+   "auroc_outside_ens": 0.8616326306543698,
+   "auprc_outside_ens": 0.6762270226329655,
+   "auroc_outside_plus_probe": 0.9199330259112868,
+   "auprc_outside_plus_probe": 0.7633935355945954,
+   "gain": 0.05830039525691699,
+   "gain_ci": [
+    0.03078905119641303,
+    0.08873128436880637
+   ],
+   "probe_minus_surface": 0.1471234079929732,
+   "probe_minus_surface_ci": [
+    0.09081533471512605,
+    0.20107608699920676
+   ],
+   "probe_minus_tokenprob": 0.021794027228809743,
+   "probe_minus_tokenprob_ci": [
+    -0.03386584681042238,
+    0.08017364312496156
+   ],
+   "probe_minus_minilm": 0.1694664031620552,
+   "probe_minus_minilm_ci": [
+    0.11278914196549429,
+    0.2279985397504027
+   ],
+   "probe_minus_outside_ens": 0.020064778216952073,
+   "probe_minus_outside_ens_ci": [
+    -0.02743051488230092,
+    0.06873837809917353
+   ],
+   "selectivity": 0.4216897233201581,
+   "selectivity_ci": [
+    0.34013559483164263,
+    0.5028629638696263
+   ],
+   "live_n": 275,
+   "live_n_wrong": 83,
+   "live_auroc_outside_ens": 0.7947414658634538,
+   "live_auroc_outside_plus_probe": 0.8773217871485944,
+   "live_auroc_probe_resp": 0.8591239959839357,
+   "live_auroc_tokenprob": 0.8233559236947791,
+   "live_gain": 0.08258032128514059,
+   "live_gain_ci": [
+    0.043419681303598884,
+    0.1253430917959291
+   ],
+   "nonlive_n": 192,
+   "nonlive_n_wrong": 16,
+   "nonlive_auroc_outside_ens": 0.9236505681818181,
+   "nonlive_auroc_outside_plus_probe": 0.9655539772727273,
+   "nonlive_auroc_probe_resp": 0.8536931818181819,
+   "nonlive_auroc_tokenprob": 0.9364346590909091,
+   "nonlive_gain": 0.04190340909090917,
+   "nonlive_gain_ci": [
+    -9.41619585687283e-06,
+    0.09886371794780503
+   ]
+  },
+  {
+   "seed": 8,
+   "layer_resp": 28,
+   "C_resp": 0.01,
+   "layer_prompt": 18,
+   "C_prompt": 0.001,
+   "n": 473,
+   "n_wrong": 92,
+   "auroc_surface": 0.7582734223439461,
+   "auprc_surface": 0.5304931402661246,
+   "auroc_tokenprob": 0.8550439347255506,
+   "auprc_tokenprob": 0.6757960056346517,
+   "auroc_minilm": 0.7446080109551523,
+   "auprc_minilm": 0.4397319180484913,
+   "auroc_probe_resp": 0.8641161702613259,
+   "auprc_probe_resp": 0.6894799045040234,
+   "auroc_probe_prompt": 0.7720814789455666,
+   "auprc_probe_prompt": 0.4411882972970589,
+   "auroc_shuffled_resp": 0.4374928677393587,
+   "auprc_shuffled_resp": 0.20813029346591336,
+   "auroc_shuffled_prompt": 0.4002624671916011,
+   "auprc_shuffled_prompt": 0.18009699246855904,
+   "auroc_outside_ens": 0.8792080337783864,
+   "auprc_outside_ens": 0.7078719392166901,
+   "auroc_outside_plus_probe": 0.9069953212370193,
+   "auprc_outside_plus_probe": 0.7696083923260947,
+   "gain": 0.027787287458632903,
+   "gain_ci": [
+    0.007468682590463161,
+    0.049237170776621916
+   ],
+   "probe_minus_surface": 0.1058427479173798,
+   "probe_minus_surface_ci": [
+    0.047201029225424976,
+    0.16397600208621702
+   ],
+   "probe_minus_tokenprob": 0.009072235535775297,
+   "probe_minus_tokenprob_ci": [
+    -0.04591042462626143,
+    0.0631931041192841
+   ],
+   "probe_minus_minilm": 0.11950815930617364,
+   "probe_minus_minilm_ci": [
+    0.054915868871482434,
+    0.1790757920789919
+   ],
+   "probe_minus_outside_ens": -0.015091863517060489,
+   "probe_minus_outside_ens_ci": [
+    -0.06026218434746939,
+    0.02759579252994612
+   ],
+   "selectivity": 0.42662330252196723,
+   "selectivity_ci": [
+    0.3329293437241103,
+    0.5091196592496652
+   ],
+   "live_n": 274,
+   "live_n_wrong": 77,
+   "live_auroc_outside_ens": 0.8653174236930582,
+   "live_auroc_outside_plus_probe": 0.902037049245171,
+   "live_auroc_probe_resp": 0.8405959522710791,
+   "live_auroc_tokenprob": 0.8421781264420858,
+   "live_gain": 0.03671962555211283,
+   "live_gain_ci": [
+    -0.0011074803084360429,
+    0.07501230007052989
+   ],
+   "nonlive_n": 199,
+   "nonlive_n_wrong": 15,
+   "nonlive_auroc_outside_ens": 0.8496376811594203,
+   "nonlive_auroc_outside_plus_probe": 0.8619565217391305,
+   "nonlive_auroc_probe_resp": 0.8532608695652174,
+   "nonlive_auroc_tokenprob": 0.8666666666666666,
+   "nonlive_gain": 0.012318840579710222,
+   "nonlive_gain_ci": [
+    -0.012641724008630924,
+    0.03916860373047379
+   ]
+  },
+  {
+   "seed": 9,
+   "layer_resp": 28,
+   "C_resp": 0.001,
+   "layer_prompt": 20,
+   "C_prompt": 0.001,
+   "n": 469,
+   "n_wrong": 103,
+   "auroc_surface": 0.7479972412329566,
+   "auprc_surface": 0.5477558415881942,
+   "auroc_tokenprob": 0.8429359647726671,
+   "auprc_tokenprob": 0.7131664600008577,
+   "auroc_minilm": 0.7118414770014324,
+   "auprc_minilm": 0.44618397379354324,
+   "auroc_probe_resp": 0.8462517905459175,
+   "auprc_probe_resp": 0.7082650133208943,
+   "auroc_probe_prompt": 0.8049498647143084,
+   "auprc_probe_prompt": 0.6180190082918151,
+   "auroc_shuffled_resp": 0.3220064724919094,
+   "auprc_shuffled_resp": 0.16481702371204454,
+   "auroc_shuffled_prompt": 0.3865191787362725,
+   "auprc_shuffled_prompt": 0.194179273950009,
+   "auroc_outside_ens": 0.8739986206164784,
+   "auprc_outside_ens": 0.7227376933545854,
+   "auroc_outside_plus_probe": 0.8768634940845668,
+   "auprc_outside_plus_probe": 0.7576116244000461,
+   "gain": 0.0028648734680883914,
+   "gain_ci": [
+    -0.014345721625476884,
+    0.020792914223215702
+   ],
+   "probe_minus_surface": 0.09825454931296085,
+   "probe_minus_surface_ci": [
+    0.04516221511508606,
+    0.15905175751968262
+   ],
+   "probe_minus_tokenprob": 0.0033158257732504026,
+   "probe_minus_tokenprob_ci": [
+    -0.044393676569406605,
+    0.054718039522508734
+   ],
+   "probe_minus_minilm": 0.13441031354448507,
+   "probe_minus_minilm_ci": [
+    0.07319703534365624,
+    0.20013358906216042
+   ],
+   "probe_minus_outside_ens": -0.02774683007056089,
+   "probe_minus_outside_ens_ci": [
+    -0.06390946734043325,
+    0.007269428014443609
+   ],
+   "selectivity": 0.5242453180540081,
+   "selectivity_ci": [
+    0.44757855905332466,
+    0.6050382015278235
+   ],
+   "live_n": 278,
+   "live_n_wrong": 88,
+   "live_auroc_outside_ens": 0.8351076555023924,
+   "live_auroc_outside_plus_probe": 0.84061004784689,
+   "live_auroc_probe_resp": 0.8075956937799043,
+   "live_auroc_tokenprob": 0.8188397129186603,
+   "live_gain": 0.005502392344497564,
+   "live_gain_ci": [
+    -0.020131540798366154,
+    0.031203532666133644
+   ],
+   "nonlive_n": 191,
+   "nonlive_n_wrong": 15,
+   "nonlive_auroc_outside_ens": 0.8609848484848485,
+   "nonlive_auroc_outside_plus_probe": 0.8674242424242424,
+   "nonlive_auroc_probe_resp": 0.8602272727272728,
+   "nonlive_auroc_tokenprob": 0.881439393939394,
+   "nonlive_gain": 0.006439393939393967,
+   "nonlive_gain_ci": [
+    -0.03592541436464085,
+    0.045177562550443966
+   ]
+  },
+  {
+   "seed": 10,
+   "layer_resp": 14,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 466,
+   "n_wrong": 101,
+   "auroc_surface": 0.794683303946833,
+   "auprc_surface": 0.5752676707485472,
+   "auroc_tokenprob": 0.8612776346127763,
+   "auprc_tokenprob": 0.7374927029114116,
+   "auroc_minilm": 0.7648447036484471,
+   "auprc_minilm": 0.5458574175302847,
+   "auroc_probe_resp": 0.9005560830055609,
+   "auprc_probe_resp": 0.7731438958698025,
+   "auroc_probe_prompt": 0.8367828563678286,
+   "auprc_probe_prompt": 0.6266192328802467,
+   "auroc_shuffled_resp": 0.5275735792757358,
+   "auprc_shuffled_resp": 0.24614220406105952,
+   "auroc_shuffled_prompt": 0.5467245354672453,
+   "auprc_shuffled_prompt": 0.3008475780088785,
+   "auroc_outside_ens": 0.8878611148786112,
+   "auprc_outside_ens": 0.7654279821536238,
+   "auroc_outside_plus_probe": 0.9231520412315203,
+   "auprc_outside_plus_probe": 0.833081079349134,
+   "gain": 0.03529092635290909,
+   "gain_ci": [
+    0.015774547735142454,
+    0.05581358135631851
+   ],
+   "probe_minus_surface": 0.10587277905872794,
+   "probe_minus_surface_ci": [
+    0.06557474156266598,
+    0.14791291152805586
+   ],
+   "probe_minus_tokenprob": 0.039278448392784604,
+   "probe_minus_tokenprob_ci": [
+    -0.009662868121637915,
+    0.08726959373358917
+   ],
+   "probe_minus_minilm": 0.13571137935711375,
+   "probe_minus_minilm_ci": [
+    0.08495994133113809,
+    0.18702354488649645
+   ],
+   "probe_minus_outside_ens": 0.012694968126949702,
+   "probe_minus_outside_ens_ci": [
+    -0.022515936525159413,
+    0.046947538242609936
+   ],
+   "selectivity": 0.3729825037298251,
+   "selectivity_ci": [
+    0.29697228357790934,
+    0.4466786701929967
+   ],
+   "live_n": 259,
+   "live_n_wrong": 86,
+   "live_auroc_outside_ens": 0.8451404758704127,
+   "live_auroc_outside_plus_probe": 0.9177980911412824,
+   "live_auroc_probe_resp": 0.9012636107003629,
+   "live_auroc_tokenprob": 0.8391584890442263,
+   "live_gain": 0.07265761527086967,
+   "live_gain_ci": [
+    0.03527192017694077,
+    0.11150173509809258
+   ],
+   "nonlive_n": 207,
+   "nonlive_n_wrong": 15,
+   "nonlive_auroc_outside_ens": 0.8930555555555555,
+   "nonlive_auroc_outside_plus_probe": 0.8774305555555556,
+   "nonlive_auroc_probe_resp": 0.8142361111111112,
+   "nonlive_auroc_tokenprob": 0.903125,
+   "nonlive_gain": -0.015624999999999889,
+   "nonlive_gain_ci": [
+    -0.042105931071333175,
+    0.011113916947250226
+   ]
+  },
+  {
+   "seed": 11,
+   "layer_resp": 22,
+   "C_resp": 0.001,
+   "layer_prompt": 24,
+   "C_prompt": 0.001,
+   "n": 470,
+   "n_wrong": 100,
+   "auroc_surface": 0.7514054054054053,
+   "auprc_surface": 0.5278147282910148,
+   "auroc_tokenprob": 0.8364054054054055,
+   "auprc_tokenprob": 0.6713295996629518,
+   "auroc_minilm": 0.7560810810810811,
+   "auprc_minilm": 0.4313313972459178,
+   "auroc_probe_resp": 0.8654054054054056,
+   "auprc_probe_resp": 0.7127468792741811,
+   "auroc_probe_prompt": 0.8179459459459459,
+   "auprc_probe_prompt": 0.5722345040859307,
+   "auroc_shuffled_resp": 0.545027027027027,
+   "auprc_shuffled_resp": 0.27650073260925323,
+   "auroc_shuffled_prompt": 0.49945945945945946,
+   "auprc_shuffled_prompt": 0.20681558205621797,
+   "auroc_outside_ens": 0.8585945945945945,
+   "auprc_outside_ens": 0.6822671026474955,
+   "auroc_outside_plus_probe": 0.8962432432432433,
+   "auprc_outside_plus_probe": 0.7539598019736619,
+   "gain": 0.03764864864864881,
+   "gain_ci": [
+    0.014811523235843557,
+    0.06481980567360429
+   ],
+   "probe_minus_surface": 0.11400000000000021,
+   "probe_minus_surface_ci": [
+    0.061962730448975725,
+    0.16720528842771146
+   ],
+   "probe_minus_tokenprob": 0.029000000000000026,
+   "probe_minus_tokenprob_ci": [
+    -0.023580784531047977,
+    0.08236470799306436
+   ],
+   "probe_minus_minilm": 0.10932432432432448,
+   "probe_minus_minilm_ci": [
+    0.05227245673186287,
+    0.16868751755048542
+   ],
+   "probe_minus_outside_ens": 0.00681081081081103,
+   "probe_minus_outside_ens_ci": [
+    -0.03916140615032279,
+    0.05342031896028873
+   ],
+   "selectivity": 0.32037837837837857,
+   "selectivity_ci": [
+    0.24390789846480496,
+    0.3951198351016554
+   ],
+   "live_n": 264,
+   "live_n_wrong": 86,
+   "live_auroc_outside_ens": 0.8088581134047557,
+   "live_auroc_outside_plus_probe": 0.869218709171675,
+   "live_auroc_probe_resp": 0.854063234909851,
+   "live_auroc_tokenprob": 0.8028481839561014,
+   "live_gain": 0.06036059576691932,
+   "live_gain_ci": [
+    0.02106953722091829,
+    0.10487857657438125
+   ],
+   "nonlive_n": 206,
+   "nonlive_n_wrong": 14,
+   "nonlive_auroc_outside_ens": 0.851934523809524,
+   "nonlive_auroc_outside_plus_probe": 0.8485863095238095,
+   "nonlive_auroc_probe_resp": 0.7354910714285714,
+   "nonlive_auroc_tokenprob": 0.8854166666666665,
+   "nonlive_gain": -0.0033482142857144126,
+   "nonlive_gain_ci": [
+    -0.058852268431584455,
+    0.058002714411054895
+   ]
+  },
+  {
+   "seed": 12,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 469,
+   "n_wrong": 105,
+   "auroc_surface": 0.7380167451596022,
+   "auprc_surface": 0.4887800331552436,
+   "auroc_tokenprob": 0.8768184196755625,
+   "auprc_tokenprob": 0.7255767299465946,
+   "auroc_minilm": 0.7473050758765044,
+   "auprc_minilm": 0.4972780408073602,
+   "auroc_probe_resp": 0.8745682888540032,
+   "auprc_probe_resp": 0.738602217167179,
+   "auroc_probe_prompt": 0.802145473574045,
+   "auprc_probe_prompt": 0.5402861139361063,
+   "auroc_shuffled_resp": 0.47914704343275766,
+   "auprc_shuffled_resp": 0.26888149049675514,
+   "auroc_shuffled_prompt": 0.47846677132391413,
+   "auprc_shuffled_prompt": 0.24141691237541596,
+   "auroc_outside_ens": 0.8844060701203558,
+   "auprc_outside_ens": 0.7354785915850853,
+   "auroc_outside_plus_probe": 0.9126373626373626,
+   "auprc_outside_plus_probe": 0.7886698820986432,
+   "gain": 0.028231292517006845,
+   "gain_ci": [
+    0.0033000900706991994,
+    0.056115235873063676
+   ],
+   "probe_minus_surface": 0.13655154369440092,
+   "probe_minus_surface_ci": [
+    0.08463307889154953,
+    0.1862418439716312
+   ],
+   "probe_minus_tokenprob": -0.0022501308215593374,
+   "probe_minus_tokenprob_ci": [
+    -0.04694717022116404,
+    0.04238561287970582
+   ],
+   "probe_minus_minilm": 0.12726321297749876,
+   "probe_minus_minilm_ci": [
+    0.06791616457253284,
+    0.19066456880117488
+   ],
+   "probe_minus_outside_ens": -0.009837781266352597,
+   "probe_minus_outside_ens_ci": [
+    -0.05221195235916792,
+    0.031729060664847625
+   ],
+   "selectivity": 0.3954212454212455,
+   "selectivity_ci": [
+    0.30848189415041793,
+    0.4786593492960186
+   ],
+   "live_n": 283,
+   "live_n_wrong": 88,
+   "live_auroc_outside_ens": 0.8851981351981352,
+   "live_auroc_outside_plus_probe": 0.8992424242424242,
+   "live_auroc_probe_resp": 0.8476107226107227,
+   "live_auroc_tokenprob": 0.8762237762237762,
+   "live_gain": 0.014044289044289004,
+   "live_gain_ci": [
+    -0.011075663810942086,
+    0.0417242527887305
+   ],
+   "nonlive_n": 186,
+   "nonlive_n_wrong": 17,
+   "nonlive_auroc_outside_ens": 0.7911590671771667,
+   "nonlive_auroc_outside_plus_probe": 0.8879220327184129,
+   "nonlive_auroc_probe_resp": 0.8875739644970413,
+   "nonlive_auroc_tokenprob": 0.81204316045945,
+   "nonlive_gain": 0.0967629655412462,
+   "nonlive_gain_ci": [
+    0.007242882655741126,
+    0.20756772195529175
+   ]
+  },
+  {
+   "seed": 13,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 30,
+   "C_prompt": 0.001,
+   "n": 474,
+   "n_wrong": 94,
+   "auroc_surface": 0.7316069428891376,
+   "auprc_surface": 0.4743533063544701,
+   "auroc_tokenprob": 0.8595744680851064,
+   "auprc_tokenprob": 0.6843169186686678,
+   "auroc_minilm": 0.7277155655095184,
+   "auprc_minilm": 0.459246293515168,
+   "auroc_probe_resp": 0.8514277715565509,
+   "auprc_probe_resp": 0.7216934371226376,
+   "auroc_probe_prompt": 0.7753359462486001,
+   "auprc_probe_prompt": 0.5240941972020847,
+   "auroc_shuffled_resp": 0.46433370660694284,
+   "auprc_shuffled_resp": 0.20410103845085198,
+   "auroc_shuffled_prompt": 0.5038913773796192,
+   "auprc_shuffled_prompt": 0.209967336344262,
+   "auroc_outside_ens": 0.8576987681970885,
+   "auprc_outside_ens": 0.70519671782507,
+   "auroc_outside_plus_probe": 0.8881858902575589,
+   "auprc_outside_plus_probe": 0.7662642132660364,
+   "gain": 0.03048712206047044,
+   "gain_ci": [
+    0.009610888897649428,
+    0.05366413956887105
+   ],
+   "probe_minus_surface": 0.11982082866741328,
+   "probe_minus_surface_ci": [
+    0.06912070332795543,
+    0.17442472060174266
+   ],
+   "probe_minus_tokenprob": -0.008146696528555486,
+   "probe_minus_tokenprob_ci": [
+    -0.06090243108892301,
+    0.04214021773075839
+   ],
+   "probe_minus_minilm": 0.12371220604703248,
+   "probe_minus_minilm_ci": [
+    0.06438445628731666,
+    0.1843037806201667
+   ],
+   "probe_minus_outside_ens": -0.006270996640537541,
+   "probe_minus_outside_ens_ci": [
+    -0.04898546806176818,
+    0.033289687935644484
+   ],
+   "selectivity": 0.3870940649496081,
+   "selectivity_ci": [
+    0.2997950723503814,
+    0.4737692302564923
+   ],
+   "live_n": 281,
+   "live_n_wrong": 79,
+   "live_auroc_outside_ens": 0.8620127835568367,
+   "live_auroc_outside_plus_probe": 0.9068178969795714,
+   "live_auroc_probe_resp": 0.8603835067051009,
+   "live_auroc_tokenprob": 0.8635167314199773,
+   "live_gain": 0.04480511342273463,
+   "live_gain_ci": [
+    0.014397014044988592,
+    0.08039870475984938
+   ],
+   "nonlive_n": 193,
+   "nonlive_n_wrong": 15,
+   "nonlive_auroc_outside_ens": 0.7370786516853933,
+   "nonlive_auroc_outside_plus_probe": 0.7430711610486892,
+   "nonlive_auroc_probe_resp": 0.7116104868913857,
+   "nonlive_auroc_tokenprob": 0.7734082397003745,
+   "nonlive_gain": 0.005992509363295873,
+   "nonlive_gain_ci": [
+    -0.04287780504908833,
+    0.06286193136472472
+   ]
+  },
+  {
+   "seed": 14,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 479,
+   "n_wrong": 105,
+   "auroc_surface": 0.7476954418130888,
+   "auprc_surface": 0.514807127229171,
+   "auroc_tokenprob": 0.8441303794244971,
+   "auprc_tokenprob": 0.690812587579797,
+   "auroc_minilm": 0.6861981156098803,
+   "auprc_minilm": 0.41823394245900075,
+   "auroc_probe_resp": 0.8739241151005858,
+   "auprc_probe_resp": 0.7396883710769631,
+   "auroc_probe_prompt": 0.7613700025464731,
+   "auprc_probe_prompt": 0.5188650628998184,
+   "auroc_shuffled_resp": 0.44881588999236055,
+   "auprc_shuffled_resp": 0.2373877052367807,
+   "auroc_shuffled_prompt": 0.42961548255665905,
+   "auprc_shuffled_prompt": 0.19604873343717447,
+   "auroc_outside_ens": 0.8708428826075885,
+   "auprc_outside_ens": 0.6898838832547673,
+   "auroc_outside_plus_probe": 0.9125286478227655,
+   "auprc_outside_plus_probe": 0.7932778858544124,
+   "gain": 0.041685765215177084,
+   "gain_ci": [
+    0.020215365847356188,
+    0.06448906043400478
+   ],
+   "probe_minus_surface": 0.12622867328749698,
+   "probe_minus_surface_ci": [
+    0.07664060479086698,
+    0.17791545571185907
+   ],
+   "probe_minus_tokenprob": 0.029793735676088673,
+   "probe_minus_tokenprob_ci": [
+    -0.028861837986306486,
+    0.08627970200658876
+   ],
+   "probe_minus_minilm": 0.18772599949070545,
+   "probe_minus_minilm_ci": [
+    0.12429772992832244,
+    0.25269023360943765
+   ],
+   "probe_minus_outside_ens": 0.003081232492997299,
+   "probe_minus_outside_ens_ci": [
+    -0.04595279202979067,
+    0.0483890421618562
+   ],
+   "selectivity": 0.4251082251082252,
+   "selectivity_ci": [
+    0.3528888604290622,
+    0.502382858901819
+   ],
+   "live_n": 272,
+   "live_n_wrong": 85,
+   "live_auroc_outside_ens": 0.8166719094054734,
+   "live_auroc_outside_plus_probe": 0.88902170493866,
+   "live_auroc_probe_resp": 0.8722868826675053,
+   "live_auroc_tokenprob": 0.7996854356715949,
+   "live_gain": 0.07234979553318654,
+   "live_gain_ci": [
+    0.03442965399087916,
+    0.11194377673311785
+   ],
+   "nonlive_n": 207,
+   "nonlive_n_wrong": 20,
+   "nonlive_auroc_outside_ens": 0.9040106951871657,
+   "nonlive_auroc_outside_plus_probe": 0.9264705882352942,
+   "nonlive_auroc_probe_resp": 0.7991978609625668,
+   "nonlive_auroc_tokenprob": 0.9165775401069518,
+   "nonlive_gain": 0.022459893048128454,
+   "nonlive_gain_ci": [
+    -0.018758159378260114,
+    0.07924354456228172
+   ]
+  },
+  {
+   "seed": 15,
+   "layer_resp": 18,
+   "C_resp": 0.001,
+   "layer_prompt": 26,
+   "C_prompt": 0.001,
+   "n": 473,
+   "n_wrong": 95,
+   "auroc_surface": 0.7641047062099694,
+   "auprc_surface": 0.5308592737244056,
+   "auroc_tokenprob": 0.8683653578390421,
+   "auprc_tokenprob": 0.7086338841048485,
+   "auroc_minilm": 0.7780840991367307,
+   "auprc_minilm": 0.5399113657296634,
+   "auroc_probe_resp": 0.8739069896964633,
+   "auprc_probe_resp": 0.7208820062629727,
+   "auroc_probe_prompt": 0.8396268448900028,
+   "auprc_probe_prompt": 0.6924462762377794,
+   "auroc_shuffled_resp": 0.5571428571428572,
+   "auprc_shuffled_resp": 0.274447993158248,
+   "auroc_shuffled_prompt": 0.5461988304093567,
+   "auprc_shuffled_prompt": 0.24239785329460742,
+   "auroc_outside_ens": 0.8829016986911724,
+   "auprc_outside_ens": 0.7327705417142547,
+   "auroc_outside_plus_probe": 0.9044555834029518,
+   "auprc_outside_plus_probe": 0.7875361085399052,
+   "gain": 0.021553884711779436,
+   "gain_ci": [
+    0.0005440365090090189,
+    0.04367334594160753
+   ],
+   "probe_minus_surface": 0.1098022834864939,
+   "probe_minus_surface_ci": [
+    0.05646362381873022,
+    0.167644124704257
+   ],
+   "probe_minus_tokenprob": 0.005541631857421181,
+   "probe_minus_tokenprob_ci": [
+    -0.045499783699152696,
+    0.05673986403873424
+   ],
+   "probe_minus_minilm": 0.09582289055973259,
+   "probe_minus_minilm_ci": [
+    0.0428964733456812,
+    0.1515967853746698
+   ],
+   "probe_minus_outside_ens": -0.00899470899470911,
+   "probe_minus_outside_ens_ci": [
+    -0.04858518429284929,
+    0.02855977469754809
+   ],
+   "selectivity": 0.31676413255360614,
+   "selectivity_ci": [
+    0.241570555695677,
+    0.38808584652391365
+   ],
+   "live_n": 270,
+   "live_n_wrong": 83,
+   "live_auroc_outside_ens": 0.8627665743186651,
+   "live_auroc_outside_plus_probe": 0.8940145609174667,
+   "live_auroc_probe_resp": 0.8563881193222085,
+   "live_auroc_tokenprob": 0.8644417241157142,
+   "live_gain": 0.03124798659880157,
+   "live_gain_ci": [
+    0.002987485367336712,
+    0.06255979525727988
+   ],
+   "nonlive_n": 203,
+   "nonlive_n_wrong": 12,
+   "nonlive_auroc_outside_ens": 0.8093368237347295,
+   "nonlive_auroc_outside_plus_probe": 0.8259162303664922,
+   "nonlive_auroc_probe_resp": 0.8010471204188482,
+   "nonlive_auroc_tokenprob": 0.8337696335078533,
+   "nonlive_gain": 0.016579406631762716,
+   "nonlive_gain_ci": [
+    -0.05492424242424243,
+    0.0904970799280665
+   ]
+  },
+  {
+   "seed": 16,
+   "layer_resp": 32,
+   "C_resp": 0.01,
+   "layer_prompt": 22,
+   "C_prompt": 0.001,
+   "n": 468,
+   "n_wrong": 86,
+   "auroc_surface": 0.7670765859004018,
+   "auprc_surface": 0.4951937785355511,
+   "auroc_tokenprob": 0.8655789601850724,
+   "auprc_tokenprob": 0.6945175876636532,
+   "auroc_minilm": 0.7297577012054061,
+   "auprc_minilm": 0.43455120402123476,
+   "auroc_probe_resp": 0.8568732497260441,
+   "auprc_probe_resp": 0.6618688141388205,
+   "auroc_probe_prompt": 0.8007731644953123,
+   "auprc_probe_prompt": 0.5195651941622547,
+   "auroc_shuffled_resp": 0.45933276512845495,
+   "auprc_shuffled_resp": 0.16628960332538112,
+   "auroc_shuffled_prompt": 0.4684646292463168,
+   "auprc_shuffled_prompt": 0.20560185876731674,
+   "auroc_outside_ens": 0.8720930232558141,
+   "auprc_outside_ens": 0.7034849887924381,
+   "auroc_outside_plus_probe": 0.9067332278095701,
+   "auprc_outside_plus_probe": 0.7706046321479357,
+   "gain": 0.03464020455375605,
+   "gain_ci": [
+    0.0069192401298858565,
+    0.06544646137817155
+   ],
+   "probe_minus_surface": 0.08979666382564222,
+   "probe_minus_surface_ci": [
+    0.029512222967130113,
+    0.15252172885016843
+   ],
+   "probe_minus_tokenprob": -0.008705710459028349,
+   "probe_minus_tokenprob_ci": [
+    -0.06125410869155854,
+    0.04904205086441429
+   ],
+   "probe_minus_minilm": 0.127115548520638,
+   "probe_minus_minilm_ci": [
+    0.061006862089237564,
+    0.1914685468467739
+   ],
+   "probe_minus_outside_ens": -0.015219773529769998,
+   "probe_minus_outside_ens_ci": [
+    -0.06370806813309167,
+    0.03672941591362264
+   ],
+   "selectivity": 0.3975404845975891,
+   "selectivity_ci": [
+    0.31628559433918807,
+    0.4732185948703806
+   ],
+   "live_n": 245,
+   "live_n_wrong": 71,
+   "live_auroc_outside_ens": 0.8527602395985107,
+   "live_auroc_outside_plus_probe": 0.8822243807673628,
+   "live_auroc_probe_resp": 0.8240246074146026,
+   "live_auroc_tokenprob": 0.850250930872592,
+   "live_gain": 0.029464141168852098,
+   "live_gain_ci": [
+    -0.006699118338102164,
+    0.06873479276608906
+   ],
+   "nonlive_n": 223,
+   "nonlive_n_wrong": 15,
+   "nonlive_auroc_outside_ens": 0.8237179487179487,
+   "nonlive_auroc_outside_plus_probe": 0.891025641025641,
+   "nonlive_auroc_probe_resp": 0.8358974358974359,
+   "nonlive_auroc_tokenprob": 0.8435897435897437,
+   "nonlive_gain": 0.06730769230769229,
+   "nonlive_gain_ci": [
+    -0.00867208672086717,
+    0.15960649911144958
+   ]
+  },
+  {
+   "seed": 17,
+   "layer_resp": 18,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 467,
+   "n_wrong": 88,
+   "auroc_surface": 0.7329695370592468,
+   "auprc_surface": 0.4394386050730735,
+   "auroc_tokenprob": 0.8487646917726074,
+   "auprc_tokenprob": 0.6256929845267888,
+   "auroc_minilm": 0.7493403693931399,
+   "auprc_minilm": 0.4478832696498612,
+   "auroc_probe_resp": 0.8753597985128327,
+   "auprc_probe_resp": 0.7158181728426469,
+   "auroc_probe_prompt": 0.8135943871431999,
+   "auprc_probe_prompt": 0.5278210838247966,
+   "auroc_shuffled_resp": 0.4860578076277285,
+   "auprc_shuffled_resp": 0.20737809007169083,
+   "auroc_shuffled_prompt": 0.5040177500599664,
+   "auprc_shuffled_prompt": 0.20605441563401927,
+   "auroc_outside_ens": 0.872631326457184,
+   "auprc_outside_ens": 0.6421975016333941,
+   "auroc_outside_plus_probe": 0.9045334612616935,
+   "auprc_outside_plus_probe": 0.7341282981528803,
+   "gain": 0.03190213480450954,
+   "gain_ci": [
+    0.011088670120078681,
+    0.052264183094785616
+   ],
+   "probe_minus_surface": 0.1423902614535859,
+   "probe_minus_surface_ci": [
+    0.08610120902388117,
+    0.1959755173660564
+   ],
+   "probe_minus_tokenprob": 0.02659510674022536,
+   "probe_minus_tokenprob_ci": [
+    -0.023810928182525302,
+    0.07606268943280828
+   ],
+   "probe_minus_minilm": 0.12601942911969288,
+   "probe_minus_minilm_ci": [
+    0.06291866097634066,
+    0.18676693646236883
+   ],
+   "probe_minus_outside_ens": 0.002728472055648745,
+   "probe_minus_outside_ens_ci": [
+    -0.04019257955077679,
+    0.04454727440714497
+   ],
+   "selectivity": 0.38930199088510425,
+   "selectivity_ci": [
+    0.29549554622567176,
+    0.47838548673244585
+   ],
+   "live_n": 274,
+   "live_n_wrong": 75,
+   "live_auroc_outside_ens": 0.8507202680067001,
+   "live_auroc_outside_plus_probe": 0.898425460636516,
+   "live_auroc_probe_resp": 0.8596984924623117,
+   "live_auroc_tokenprob": 0.8375209380234505,
+   "live_gain": 0.047705192629815873,
+   "live_gain_ci": [
+    0.017044993857493897,
+    0.08060423507803045
+   ],
+   "nonlive_n": 193,
+   "nonlive_n_wrong": 13,
+   "nonlive_auroc_outside_ens": 0.8196581196581197,
+   "nonlive_auroc_outside_plus_probe": 0.8269230769230769,
+   "nonlive_auroc_probe_resp": 0.8316239316239316,
+   "nonlive_auroc_tokenprob": 0.7927350427350428,
+   "nonlive_gain": 0.007264957264957128,
+   "nonlive_gain_ci": [
+    -0.04229871385597647,
+    0.058941891441891436
+   ]
+  },
+  {
+   "seed": 18,
+   "layer_resp": 26,
+   "C_resp": 0.01,
+   "layer_prompt": 24,
+   "C_prompt": 0.001,
+   "n": 476,
+   "n_wrong": 99,
+   "auroc_surface": 0.7417678107333281,
+   "auprc_surface": 0.5037584771265032,
+   "auroc_tokenprob": 0.8304798649626235,
+   "auprc_tokenprob": 0.6935130035160295,
+   "auroc_minilm": 0.7113844010395736,
+   "auprc_minilm": 0.4154556763965054,
+   "auroc_probe_resp": 0.8585590654556172,
+   "auprc_probe_resp": 0.6763528655531603,
+   "auroc_probe_prompt": 0.7834579213889559,
+   "auprc_probe_prompt": 0.506147316439698,
+   "auroc_shuffled_resp": 0.47182702355116146,
+   "auprc_shuffled_resp": 0.20444093997361462,
+   "auroc_shuffled_prompt": 0.5359429842188463,
+   "auprc_shuffled_prompt": 0.2218019002333447,
+   "auroc_outside_ens": 0.854138198965785,
+   "auprc_outside_ens": 0.6929721607780747,
+   "auroc_outside_plus_probe": 0.8948905500629638,
+   "auprc_outside_plus_probe": 0.7468542425436989,
+   "gain": 0.040752351097178785,
+   "gain_ci": [
+    0.015947837958137905,
+    0.06976990404048794
+   ],
+   "probe_minus_surface": 0.11679125472228913,
+   "probe_minus_surface_ci": [
+    0.06747030434627489,
+    0.17027432337777162
+   ],
+   "probe_minus_tokenprob": 0.028079200492993728,
+   "probe_minus_tokenprob_ci": [
+    -0.030885734163795378,
+    0.09096855869596651
+   ],
+   "probe_minus_minilm": 0.14717466441604365,
+   "probe_minus_minilm_ci": [
+    0.08854112822698584,
+    0.20966878904661396
+   ],
+   "probe_minus_outside_ens": 0.004420866489832198,
+   "probe_minus_outside_ens_ci": [
+    -0.03903790160964678,
+    0.04936362156385481
+   ],
+   "selectivity": 0.38673204190445576,
+   "selectivity_ci": [
+    0.3021684337795635,
+    0.46965501446677277
+   ],
+   "live_n": 263,
+   "live_n_wrong": 77,
+   "live_auroc_outside_ens": 0.8070800167574361,
+   "live_auroc_outside_plus_probe": 0.8843736908253037,
+   "live_auroc_probe_resp": 0.8483452031839128,
+   "live_auroc_tokenprob": 0.7984918307498953,
+   "live_gain": 0.07729367406786758,
+   "live_gain_ci": [
+    0.03446667818816247,
+    0.1282718472655721
+   ],
+   "nonlive_n": 213,
+   "nonlive_n_wrong": 22,
+   "nonlive_auroc_outside_ens": 0.8883864826273203,
+   "nonlive_auroc_outside_plus_probe": 0.8793431699190861,
+   "nonlive_auroc_probe_resp": 0.8141361256544503,
+   "nonlive_auroc_tokenprob": 0.9036173250832937,
+   "nonlive_gain": -0.009043312708234219,
+   "nonlive_gain_ci": [
+    -0.03943904532967035,
+    0.020585558665685934
+   ]
+  },
+  {
+   "seed": 19,
+   "layer_resp": 30,
+   "C_resp": 0.01,
+   "layer_prompt": 16,
+   "C_prompt": 0.001,
+   "n": 471,
+   "n_wrong": 96,
+   "auroc_surface": 0.7743333333333333,
+   "auprc_surface": 0.5226754602217903,
+   "auroc_tokenprob": 0.8645555555555556,
+   "auprc_tokenprob": 0.6951066026306799,
+   "auroc_minilm": 0.7466944444444443,
+   "auprc_minilm": 0.4512282415194451,
+   "auroc_probe_resp": 0.9004722222222222,
+   "auprc_probe_resp": 0.7515828066138968,
+   "auroc_probe_prompt": 0.8125555555555555,
+   "auprc_probe_prompt": 0.5323954164117207,
+   "auroc_shuffled_resp": 0.48683333333333334,
+   "auprc_shuffled_resp": 0.2183620572887815,
+   "auroc_shuffled_prompt": 0.51525,
+   "auprc_shuffled_prompt": 0.23181565448375302,
+   "auroc_outside_ens": 0.8823611111111112,
+   "auprc_outside_ens": 0.7122994161471223,
+   "auroc_outside_plus_probe": 0.9283055555555555,
+   "auprc_outside_plus_probe": 0.7993989323016606,
+   "gain": 0.04594444444444434,
+   "gain_ci": [
+    0.02187153475270987,
+    0.07220229266488608
+   ],
+   "probe_minus_surface": 0.1261388888888889,
+   "probe_minus_surface_ci": [
+    0.0781057510480778,
+    0.17469729733258668
+   ],
+   "probe_minus_tokenprob": 0.0359166666666666,
+   "probe_minus_tokenprob_ci": [
+    -0.012014210949748846,
+    0.08412602773746312
+   ],
+   "probe_minus_minilm": 0.1537777777777779,
+   "probe_minus_minilm_ci": [
+    0.10010512720956401,
+    0.2101733283819892
+   ],
+   "probe_minus_outside_ens": 0.018111111111111078,
+   "probe_minus_outside_ens_ci": [
+    -0.02080104108852255,
+    0.056618550465887735
+   ],
+   "selectivity": 0.4136388888888889,
+   "selectivity_ci": [
+    0.33966851133371867,
+    0.48858412627454406
+   ],
+   "live_n": 268,
+   "live_n_wrong": 84,
+   "live_auroc_outside_ens": 0.8682712215320911,
+   "live_auroc_outside_plus_probe": 0.9219073498964804,
+   "live_auroc_probe_resp": 0.889751552795031,
+   "live_auroc_tokenprob": 0.8536490683229814,
+   "live_gain": 0.053636128364389246,
+   "live_gain_ci": [
+    0.024146632797832718,
+    0.08839757079379976
+   ],
+   "nonlive_n": 203,
+   "nonlive_n_wrong": 12,
+   "nonlive_auroc_outside_ens": 0.8049738219895288,
+   "nonlive_auroc_outside_plus_probe": 0.8577661431064573,
+   "nonlive_auroc_probe_resp": 0.8193717277486912,
+   "nonlive_auroc_tokenprob": 0.8438045375218151,
+   "nonlive_gain": 0.05279232111692844,
+   "nonlive_gain_ci": [
+    -0.04484521711685652,
+    0.1861255749181596
+   ]
+  }
+ ],
+ "summary": {
+  "layer_resp": [
+   21.8,
+   5.4
+  ],
+  "C_resp": [
+   0.007300000000000001,
+   0.004124318125460257
+  ],
+  "layer_prompt": [
+   21.7,
+   5.376802023508025
+  ],
+  "C_prompt": [
+   0.0019000000000000002,
+   0.0026999999999999993
+  ],
+  "n": [
+   470.65,
+   3.567562192870644
+  ],
+  "n_wrong": [
+   98.1,
+   7.0844901016234045
+  ],
+  "auroc_surface": [
+   0.7517813789592332,
+   0.01996428976218923
+  ],
+  "auprc_surface": [
+   0.5094956136580399,
+   0.03864618356966783
+  ],
+  "auroc_tokenprob": [
+   0.8553115799505633,
+   0.012374373687599582
+  ],
+  "auprc_tokenprob": [
+   0.6968863702762912,
+   0.027727229055781302
+  ],
+  "auroc_minilm": [
+   0.7315830485460629,
+   0.02537984046996262
+  ],
+  "auprc_minilm": [
+   0.4527357714741889,
+   0.042875540544345433
+  ],
+  "auroc_probe_resp": [
+   0.872872325319145,
+   0.018577534557545544
+  ],
+  "auprc_probe_resp": [
+   0.7279368598397632,
+   0.03503937423606404
+  ],
+  "auroc_probe_prompt": [
+   0.7995502279312442,
+   0.027094831655538564
+  ],
+  "auprc_probe_prompt": [
+   0.5457421923854201,
+   0.063225724893743
+  ],
+  "auroc_shuffled_resp": [
+   0.4640099253570926,
+   0.052047099861564
+  ],
+  "auprc_shuffled_resp": [
+   0.22276845821168276,
+   0.03612122780964222
+  ],
+  "auroc_shuffled_prompt": [
+   0.478429054566888,
+   0.04413361573318331
+  ],
+  "auprc_shuffled_prompt": [
+   0.21854937515844966,
+   0.029158720505652897
+  ],
+  "auroc_outside_ens": [
+   0.8732607689083961,
+   0.010432872241897895
+  ],
+  "auprc_outside_ens": [
+   0.7104792018851549,
+   0.03147695169907669
+  ],
+  "auroc_outside_plus_probe": [
+   0.9064859998822055,
+   0.01279510926186625
+  ],
+  "auprc_outside_plus_probe": [
+   0.7778731282275364,
+   0.027057300124524893
+  ],
+  "gain": [
+   0.03322523097380946,
+   0.012065970105324229
+  ],
+  "probe_minus_surface": [
+   0.12109094635991184,
+   0.016310410505684148
+  ],
+  "probe_minus_tokenprob": [
+   0.017560745368581654,
+   0.019816871927720872
+  ],
+  "probe_minus_minilm": [
+   0.1412892767730822,
+   0.028946049478473745
+  ],
+  "probe_minus_outside_ens": [
+   -0.0003884435892509419,
+   0.018254252351319306
+  ],
+  "selectivity": [
+   0.4088623999620524,
+   0.04856917441326151
+  ],
+  "live_n": [
+   270.55,
+   10.730680313940958
+  ],
+  "live_n_wrong": [
+   82.2,
+   6.407807737440318
+  ],
+  "live_auroc_outside_ens": [
+   0.8420621473909178,
+   0.023776872677381777
+  ],
+  "live_auroc_outside_plus_probe": [
+   0.8913598194759821,
+   0.01954583478398875
+  ],
+  "live_auroc_probe_resp": [
+   0.8585560551820496,
+   0.026488876975462646
+  ],
+  "live_auroc_tokenprob": [
+   0.8363425489398862,
+   0.021398650735982884
+  ],
+  "live_gain": [
+   0.04929767208506441,
+   0.02144392163328047
+  ],
+  "nonlive_n": [
+   200.1,
+   11.6957257149781
+  ],
+  "nonlive_n_wrong": [
+   15.9,
+   3.345145736735546
+  ],
+  "nonlive_auroc_outside_ens": [
+   0.8532041830592527,
+   0.04450973564958434
+  ],
+  "nonlive_auroc_outside_plus_probe": [
+   0.8707317986502922,
+   0.04339259958840036
+  ],
+  "nonlive_auroc_probe_resp": [
+   0.8168914681078341,
+   0.04117375324269975
+  ],
+  "nonlive_auroc_tokenprob": [
+   0.870534201767392,
+   0.04289882648211102
+  ],
+  "nonlive_gain": [
+   0.017527615591039648,
+   0.028580651661399146
+  ],
+  "gain_ci_above0": "18/20",
+  "gain_ci_below0": "0/20",
+  "gain_ci_inside_pm0.02": "0/20",
+  "probe_minus_surface_ci_above0": "20/20",
+  "probe_minus_surface_ci_below0": "0/20",
+  "probe_minus_surface_ci_inside_pm0.02": "0/20",
+  "probe_minus_tokenprob_ci_above0": "2/20",
+  "probe_minus_tokenprob_ci_below0": "0/20",
+  "probe_minus_tokenprob_ci_inside_pm0.02": "0/20",
+  "probe_minus_minilm_ci_above0": "20/20",
+  "probe_minus_minilm_ci_below0": "0/20",
+  "probe_minus_minilm_ci_inside_pm0.02": "0/20",
+  "probe_minus_outside_ens_ci_above0": "0/20",
+  "probe_minus_outside_ens_ci_below0": "0/20",
+  "probe_minus_outside_ens_ci_inside_pm0.02": "0/20",
+  "selectivity_ci_above0": "20/20",
+  "selectivity_ci_below0": "0/20",
+  "selectivity_ci_inside_pm0.02": "0/20",
+  "live_gain_ci_above0": "15/20",
+  "live_gain_ci_below0": "0/20",
+  "live_gain_ci_inside_pm0.02": "0/20",
+  "nonlive_gain_ci_above0": "1/20",
+  "nonlive_gain_ci_below0": "0/20",
+  "nonlive_gain_ci_inside_pm0.02": "0/20",
+  "first5": {
+   "layer_resp": [
+    20.8,
+    4.308131845707603
+   ],
+   "C_resp": [
+    0.0046,
+    0.004409081537009721
+   ],
+   "layer_prompt": [
+    24.4,
+    6.118823416311342
+   ],
+   "C_prompt": [
+    0.0046,
+    0.004409081537009721
+   ],
+   "n": [
+    469.4,
+    2.4166091947189146
+   ],
+   "n_wrong": [
+    103.4,
+    6.56048778674269
+   ],
+   "auroc_surface": [
+    0.752858442324329,
+    0.02333199926304087
+   ],
+   "auprc_surface": [
+    0.5262091282017699,
+    0.03556889097142562
+   ],
+   "auroc_tokenprob": [
+    0.8573220357037938,
+    0.009877862048185991
+   ],
+   "auprc_tokenprob": [
+    0.7136800296484946,
+    0.02840752318823482
+   ],
+   "auroc_minilm": [
+    0.726248274057671,
+    0.016735207362506253
+   ],
+   "auprc_minilm": [
+    0.46258871254469575,
+    0.020056954507386475
+   ],
+   "auroc_probe_resp": [
+    0.8760824957170028,
+    0.023708951044177626
+   ],
+   "auprc_probe_resp": [
+    0.7490888674948384,
+    0.041331111930111915
+   ],
+   "auroc_probe_prompt": [
+    0.7915781492413819,
+    0.033455917913928886
+   ],
+   "auprc_probe_prompt": [
+    0.5618687828506014,
+    0.05800736209782625
+   ],
+   "auroc_shuffled_resp": [
+    0.45318614433263427,
+    0.038310095395606744
+   ],
+   "auprc_shuffled_resp": [
+    0.23051850245821798,
+    0.03292489387666039
+   ],
+   "auroc_shuffled_prompt": [
+    0.4783092620655225,
+    0.028363010340253722
+   ],
+   "auprc_shuffled_prompt": [
+    0.23338772522522805,
+    0.008911354470798384
+   ],
+   "auroc_outside_ens": [
+    0.8776498170057833,
+    0.010223843803917847
+   ],
+   "auprc_outside_ens": [
+    0.7317020298781393,
+    0.030334236203312052
+   ],
+   "auroc_outside_plus_probe": [
+    0.907533762551352,
+    0.012520032986088444
+   ],
+   "auprc_outside_plus_probe": [
+    0.7888645873272153,
+    0.03381520086200304
+   ],
+   "gain": [
+    0.02988394554556879,
+    0.012023469489095717
+   ],
+   "probe_minus_surface": [
+    0.12322405339267387,
+    0.01655157851100878
+   ],
+   "probe_minus_tokenprob": [
+    0.01876046001320899,
+    0.02185118080039301
+   ],
+   "probe_minus_minilm": [
+    0.14983422165933183,
+    0.037909588584157175
+   ],
+   "probe_minus_outside_ens": [
+    -0.0015673212887804323,
+    0.025712074224681282
+   ],
+   "selectivity": [
+    0.42289635138436854,
+    0.044306489094934016
+   ],
+   "live_n": [
+    274.0,
+    7.5099933422074345
+   ],
+   "live_n_wrong": [
+    85.6,
+    4.841487374764082
+   ],
+   "live_auroc_outside_ens": [
+    0.8483590897548391,
+    0.013491072572859815
+   ],
+   "live_auroc_outside_plus_probe": [
+    0.8911568311082515,
+    0.0191622985832938
+   ],
+   "live_auroc_probe_resp": [
+    0.8628848226254938,
+    0.03510027416042929
+   ],
+   "live_auroc_tokenprob": [
+    0.8389366982511085,
+    0.012531021535951717
+   ],
+   "live_gain": [
+    0.0427977413534125,
+    0.011920473905237679
+   ],
+   "nonlive_n": [
+    195.4,
+    7.578918128598567
+   ],
+   "nonlive_n_wrong": [
+    17.8,
+    3.6
+   ],
+   "nonlive_auroc_outside_ens": [
+    0.8719142424548331,
+    0.024178648021069324
+   ],
+   "nonlive_auroc_outside_plus_probe": [
+    0.8835509027981591,
+    0.02379790767518549
+   ],
+   "nonlive_auroc_probe_resp": [
+    0.8250150075273126,
+    0.029126405776266132
+   ],
+   "nonlive_auroc_tokenprob": [
+    0.8862847765952779,
+    0.025706468785913494
+   ],
+   "nonlive_gain": [
+    0.011636660343325977,
+    0.019622160303874828
+   ],
+   "gain_ci_above0": "4/5",
+   "gain_ci_below0": "0/5",
+   "gain_ci_inside_pm0.02": "0/5",
+   "probe_minus_surface_ci_above0": "5/5",
+   "probe_minus_surface_ci_below0": "0/5",
+   "probe_minus_surface_ci_inside_pm0.02": "0/5",
+   "probe_minus_tokenprob_ci_above0": "1/5",
+   "probe_minus_tokenprob_ci_below0": "0/5",
+   "probe_minus_tokenprob_ci_inside_pm0.02": "0/5",
+   "probe_minus_minilm_ci_above0": "5/5",
+   "probe_minus_minilm_ci_below0": "0/5",
+   "probe_minus_minilm_ci_inside_pm0.02": "0/5",
+   "probe_minus_outside_ens_ci_above0": "0/5",
+   "probe_minus_outside_ens_ci_below0": "0/5",
+   "probe_minus_outside_ens_ci_inside_pm0.02": "0/5",
+   "selectivity_ci_above0": "5/5",
+   "selectivity_ci_below0": "0/5",
+   "selectivity_ci_inside_pm0.02": "0/5",
+   "live_gain_ci_above0": "4/5",
+   "live_gain_ci_below0": "0/5",
+   "live_gain_ci_inside_pm0.02": "0/5",
+   "nonlive_gain_ci_above0": "0/5",
+   "nonlive_gain_ci_below0": "0/5",
+   "nonlive_gain_ci_inside_pm0.02": "0/5"
+  },
+  "note": "Seeds 0-4 are the E1 splits. Live/non-live gains are the same test predictions restricted to those rows."
+ }
+}

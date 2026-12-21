@@ -1,0 +1,87 @@
+[
+  {
+    "seed": 0,
+    "n_test": 469,
+    "n_wrong": 116,
+    "layer": 18,
+    "auroc_judge": 0.7572042590602714,
+    "auroc_probe": 0.8820699423659275,
+    "auroc_outside": 0.8730585132362997,
+    "auroc_outside_judge": 0.8864657614535509,
+    "auroc_outside_judge_probe": 0.9185308195760477,
+    "judge_gain": 0.013407248217251255,
+    "probe_gain_after_judge": 0.032065058122496715,
+    "probe_gain_after_judge_ci": [
+      0.011349030284532843,
+      0.05563466174567611
+    ]
+  },
+  {
+    "seed": 1,
+    "n_test": 465,
+    "n_wrong": 102,
+    "layer": 18,
+    "auroc_judge": 0.7738616107600064,
+    "auroc_probe": 0.8802463134013936,
+    "auroc_outside": 0.8656619672662454,
+    "auroc_outside_judge": 0.8824609733700642,
+    "auroc_outside_judge_probe": 0.9017177118781396,
+    "judge_gain": 0.016799006103818792,
+    "probe_gain_after_judge": 0.01925673850807541,
+    "probe_gain_after_judge_ci": [
+      0.005056778179338711,
+      0.03487741694062076
+    ]
+  },
+  {
+    "seed": 2,
+    "n_test": 472,
+    "n_wrong": 97,
+    "layer": 26,
+    "auroc_judge": 0.7293195876288661,
+    "auroc_probe": 0.8401374570446735,
+    "auroc_outside": 0.87293470790378,
+    "auroc_outside_judge": 0.8865704467353952,
+    "auroc_outside_judge_probe": 0.9024604810996564,
+    "judge_gain": 0.013635738831615174,
+    "probe_gain_after_judge": 0.015890034364261174,
+    "probe_gain_after_judge_ci": [
+      -0.0025714705662155555,
+      0.037142245788716804
+    ]
+  },
+  {
+    "seed": 3,
+    "n_test": 470,
+    "n_wrong": 100,
+    "layer": 26,
+    "auroc_judge": 0.7552432432432433,
+    "auroc_probe": 0.8651351351351351,
+    "auroc_outside": 0.8956756756756756,
+    "auroc_outside_judge": 0.9062162162162163,
+    "auroc_outside_judge_probe": 0.9151351351351351,
+    "judge_gain": 0.010540540540540655,
+    "probe_gain_after_judge": 0.008918918918918828,
+    "probe_gain_after_judge_ci": [
+      -0.0038388995550777652,
+      0.023497477746039042
+    ]
+  },
+  {
+    "seed": 4,
+    "n_test": 471,
+    "n_wrong": 102,
+    "layer": 16,
+    "auroc_judge": 0.7520192358786334,
+    "auroc_probe": 0.9127743238216697,
+    "auroc_outside": 0.8809182209469154,
+    "auroc_outside_judge": 0.8921834316382379,
+    "auroc_outside_judge_probe": 0.9363143631436315,
+    "judge_gain": 0.01126521069132247,
+    "probe_gain_after_judge": 0.0441309315053936,
+    "probe_gain_after_judge_ci": [
+      0.020914796324742538,
+      0.07118277501340226
+    ]
+  }
+]
